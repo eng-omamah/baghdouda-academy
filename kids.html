@@ -224,29 +224,28 @@
         }
 
         /* =========================
-           TOPICS (CLEAR & ACCESSIBLE)
+           TOPICS (CLEAR & BALANCED)
         ========================= */
         .content-title {
             display: flex;
             align-items: center;
-            gap: 12px;
-            margin-bottom: 22px;
-            padding-top: 26px;
-            border-top: 1px solid #e2e8f0;
+            gap: 10px;
+            margin-bottom: 18px;
+            padding-top: 25px;
+            border-top: 1px solid #edf1f5;
             color: #0f172a;
-            font-size: 19px;
+            font-size: 18px;
             font-weight: 800;
         }
 
         .content-title i {
-            color: #2563eb;
-            font-size: 20px;
+            color: #475569;
         }
 
         .topics {
             display: grid;
             grid-template-columns: repeat(2, minmax(0, 1fr));
-            gap: 16px;
+            gap: 14px;
             margin: 0;
             padding: 0;
             list-style: none;
@@ -255,37 +254,27 @@
         .topic {
             display: flex;
             align-items: flex-start;
-            gap: 13px;
-            padding: 18px 20px;
+            gap: 12px;
+            padding: 16px 18px;
             background: #f8fafc;
-            border: 1px solid #cbd5e1;
-            border-radius: 16px;
-            color: #0f172a;
-            font-size: 16px;
-            font-weight: 700;
+            border: 1px solid #e2e8f0;
+            border-radius: 15px;
+            color: #334155;
+            font-size: 15.5px;
+            font-weight: 600;
             line-height: 1.9;
-            transition: all 0.3s cubic-bezier(.2, .8, .2, 1);
+            transition: all 0.25s ease;
         }
 
         .topic:hover {
-            background: #ffffff;
-            border-color: #2563eb;
-            box-shadow: 0 8px 22px rgba(37, 99, 235, 0.1);
-            transform: translateY(-2px);
+            background: #f1f5f9;
+            border-color: #cbd5e1;
         }
 
         .topic i {
-            margin-top: 6px;
-            width: 24px;
-            height: 24px;
-            flex-shrink: 0;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            border-radius: 50%;
-            background: #dbeafe;
-            color: #1d4ed8;
-            font-size: 12px;
+            margin-top: 8px;
+            color: #475569;
+            font-size: 11px;
         }
 
         /* =========================
@@ -330,9 +319,9 @@
         }
 
         .level-2-card .stage-description {
-            color: rgba(255, 255, 255, 0.9);
+            color: rgba(255, 255, 255, 0.88);
             margin-bottom: 0;
-            font-size: 16px;
+            font-size: 15.5px;
             font-weight: 600;
             line-height: 2.2;
         }
@@ -389,13 +378,12 @@
 
             .topics {
                 grid-template-columns: 1fr;
-                gap: 13px;
             }
 
             .topic {
-                font-size: 15px;
-                font-weight: 700;
-                padding: 16px;
+                font-size: 14.5px;
+                font-weight: 600;
+                padding: 15px 16px;
             }
         }
     </style>
