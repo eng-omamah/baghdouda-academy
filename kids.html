@@ -142,8 +142,9 @@
         .section-title p {
             max-width: 720px;
             margin: auto;
-            color: #64748b;
+            color: #475569;
             font-size: 15px;
+            font-weight: 600;
             line-height: 2.1;
         }
 
@@ -216,34 +217,36 @@
 
         .stage-description {
             margin: 0 0 28px;
-            color: #64748b;
-            font-size: 15px;
+            color: #334155;
+            font-size: 15.5px;
+            font-weight: 600;
             line-height: 2.1;
         }
 
         /* =========================
-           TOPICS GRID
+           TOPICS (CLEAR & ACCESSIBLE)
         ========================= */
         .content-title {
             display: flex;
             align-items: center;
             gap: 12px;
-            margin-bottom: 20px;
-            padding-top: 25px;
-            border-top: 1px solid #f1f5f9;
+            margin-bottom: 22px;
+            padding-top: 26px;
+            border-top: 1px solid #e2e8f0;
             color: #0f172a;
-            font-size: 17px;
+            font-size: 19px;
             font-weight: 800;
         }
 
         .content-title i {
             color: #2563eb;
+            font-size: 20px;
         }
 
         .topics {
             display: grid;
             grid-template-columns: repeat(2, minmax(0, 1fr));
-            gap: 14px;
+            gap: 16px;
             margin: 0;
             padding: 0;
             list-style: none;
@@ -252,28 +255,37 @@
         .topic {
             display: flex;
             align-items: flex-start;
-            gap: 12px;
-            padding: 16px 18px;
+            gap: 13px;
+            padding: 18px 20px;
             background: #f8fafc;
-            border: 1px solid #eef2f7;
+            border: 1px solid #cbd5e1;
             border-radius: 16px;
-            color: #475569;
-            font-size: 14px;
+            color: #0f172a;
+            font-size: 16px;
+            font-weight: 700;
             line-height: 1.9;
-            transition: all 0.3s ease;
+            transition: all 0.3s cubic-bezier(.2, .8, .2, 1);
         }
 
         .topic:hover {
             background: #ffffff;
-            border-color: #cbd8e8;
-            box-shadow: 0 6px 18px rgba(15, 23, 42, 0.04);
+            border-color: #2563eb;
+            box-shadow: 0 8px 22px rgba(37, 99, 235, 0.1);
             transform: translateY(-2px);
         }
 
         .topic i {
-            margin-top: 7px;
-            color: #2563eb;
-            font-size: 11px;
+            margin-top: 6px;
+            width: 24px;
+            height: 24px;
+            flex-shrink: 0;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background: #dbeafe;
+            color: #1d4ed8;
+            font-size: 12px;
         }
 
         /* =========================
@@ -318,8 +330,10 @@
         }
 
         .level-2-card .stage-description {
-            color: rgba(255, 255, 255, 0.85);
+            color: rgba(255, 255, 255, 0.9);
             margin-bottom: 0;
+            font-size: 16px;
+            font-weight: 600;
             line-height: 2.2;
         }
 
@@ -370,16 +384,18 @@
             }
 
             .stage-description {
-                font-size: 14px;
+                font-size: 14.5px;
             }
 
             .topics {
                 grid-template-columns: 1fr;
+                gap: 13px;
             }
 
             .topic {
-                font-size: 13px;
-                padding: 14px;
+                font-size: 15px;
+                font-weight: 700;
+                padding: 16px;
             }
         }
     </style>
@@ -518,7 +534,7 @@
                     </div>
                 </div>
                 <p class="stage-description">
-                    الانتقال لعالم الويب، ومعرفة كيفية بناء وتصميم صفحات وم مواقع الإنترنت للظهور بشكل احترافي.
+                    الانتقال لعالم الويب، ومعرفة كيفية بناء وتصميم صفحات ومواقع الإنترنت للظهور بشكل احترافي.
                 </p>
                 <div class="content-title">
                     <i class="fa-solid fa-globe"></i> محتوى المرحلة
